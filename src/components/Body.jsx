@@ -43,7 +43,8 @@ const Body = ()=>{
                 </div>
             </div>
 
-            <div className="flex flex-wrap w-10/12 m-auto">
+            <div className="grid gap-6 w-10/12 m-auto 
+                grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                 <RestaurantCard restArray={allRestArray} />
             </div>
         </div>

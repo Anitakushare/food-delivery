@@ -23,28 +23,28 @@ function Header() {
   }
 
   return (
-    <div className="flex justify-between px-8 border-b border-slate-400 dark:bg-gray-900 text-white">
+    <div className="flex justify-between px-8 border-b border-slate-400  text-white">
       <img
         src="https://png.pngtree.com/template/20200610/ourmid/pngtree-food-delivery-logo-design-image_381319.jpg"
         alt=""
         width="100px"
         height="100px"
       />
-      <ul className="flex items-center gap-8">
+      <ul className="flex items-center gap-8 text-amber-500 font-bold ">
         {/* <li>{data.loggedInUser}</li>
         <li>{onlineStatus ? "🟢" : "🔴"}</li> */}
         <Link to="/">
-          <li>Home</li>
+          <li className="hover:text-amber-400">Home</li>
         </Link>
         <Link to="/search">
-          <li>Search</li>
+          <li className="hover:text-amber-400">Search</li>
         </Link>
         <Link to="/offers">
-          <li>Offers</li>
+          <li className="hover:text-amber-400">Offers</li>
         </Link>
-        <li onClick={openModal}>SignIn</li>
+        <li onClick={openModal} className="hover:text-amber-400">SignIn</li>
         <Link to="/cart">
-          <li>Cart-{cartItems.length}</li>
+          <li className="hover:text-amber-400">Cart-{cartItems.length}</li>
         </Link>
       </ul>
       <Login isVisible={isVisible} onClose={closeModal}></Login>
